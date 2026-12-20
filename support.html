@@ -17,7 +17,7 @@
 <div class="wrap page-title"><div class="breadcrumb"><a href="index.html">首页</a> / 支持</div><h1>浮墨 FloatInk 支持</h1><p class="muted">安装、试用、购买与批注使用问题的集中解答。</p></div>
 <main style="padding-top:12px;"><div class="wrap"><div class="doc">
 <h2 style="border-top:0;margin-top:0;">联系我们</h2>
-<p>支持邮箱：<a href="mailto:1725192205@qq.com"><b>1725192205@qq.com</b></a>。请尽量在邮件中说明 Windows 版本、浮墨版本（在许可窗口或日志开头可查看）、使用的是 WPS 还是其他窗口，以及复现步骤。请不要发送含学生个人信息或未授权讲义的内容。</p>
+<p>支持邮箱：<a href="mailto:1725192205@qq.com"><b>1725192205@qq.com</b></a>。请尽量在邮件中说明 Windows 版本、浮墨版本（在许可窗口或日志开头可查看）、使用的是 WPS 文字、WPS PDF 还是 WPS 演示（以及 WPS 版本），还有复现步骤。请不要发送含学生个人信息或未授权讲义的内容。</p>
 <p>我们通常会在数个工作日内回复；这是独立开发者产品，不提供 24 小时电话支持。</p>
 <h2>常见问题</h2>
 <div class="faq">
@@ -26,12 +26,12 @@
 <details><summary>为什么商店里没有“3 天试用”的选项？</summary><p>Microsoft Store 的时长试用档位是 1/7/15/30 天等，没有 3 天档。浮墨在 Partner Center 使用官方支持的 Unlimited 试用设置，并在应用内按商店版首次启动起计时 72 小时（有效许可确认前保持只读）。完整说明见隐私与购买页面，最终以商店显示为准。</p></details>
 <details><summary>购买后换电脑或重装，怎么办？</summary><p>使用同一 Microsoft 账号登录 Microsoft Store 并安装浮墨，应用会向 Microsoft Store 查询该账号的许可并自动解锁（需要联网；也可在许可窗口点“刷新许可”）。不提供单独激活码。付款、退款和账号相关请求由 Microsoft Store 支持处理。</p></details>
 <details><summary>点击“购买完整版”没有反应或提示商店不可用？</summary><p>请确认是通过 Microsoft Store 安装的版本、已登录 Microsoft Store、网络可用；稍后点许可窗口的“刷新许可”。离线或许可接口暂时不可用时，为安全起见应用可能只读，不会把未确认当作已购买。</p></details>
-<details><summary>笔迹没有跟着 WPS 文档走/没有逐页画布？</summary><p>请确认 WPS 版本开放了相关自动化接口；若接口不可用，浮墨会回退到本机视觉方式，不会上传屏幕。可先尝试暂停/继续或重新启动浮墨。不是所有应用/版本都提供相同的原生跟随能力。</p></details>
+<details><summary>笔迹没有跟着 WPS 文档走/没有逐页画布？</summary><p>请确认使用的是受支持的 WPS 文字（Word）、WPS PDF 或 WPS 演示（PPT）全屏放映，并确认 WPS 版本开放了相关自动化接口；若 WPS 接口或跟踪异常，浮墨会用本机视觉方式作容错，不会上传屏幕。可先尝试暂停/继续或重启浮墨。本版本不对其他软件或窗口作适配或保证。</p></details>
 <details><summary>如何停止、卸载和清理本地数据？</summary><p>点工具栏“退出”可结束本次批注（可按 Ctrl+Shift+Esc 在任务管理器中查看是否仍在运行）。从 Windows 设置 → 应用 → 已安装的应用中卸载浮墨。卸载不会自动删除 <code>%LOCALAPPDATA%\FloatInk\</code>（日志、试用/许可缓存）和 <code>HKCU\Software\FloatInk\Licensing</code>；可手动删除。清除全部试用记录可能重置本地试用历史，详见隐私政策。</p></details>
 <details><summary>屏幕内容会被上传吗？</summary><p>不会由浮墨上传。屏幕帧只在本机内存中用于计算位移；只有当你主动设置调试环境变量时才会把有限诊断帧写到本机指定目录。详见 <a href="privacy.html">隐私政策</a>。</p></details>
 </div>
 <h2>系统与已知限制</h2>
-<p>Windows 10 1809（build 17763）或更新版本，x64。当前版本只对主显示器提供一个全屏批注层，不支持触摸笔压力、保存/导出、多显示器分别批注；未安装 WPS 时基本批注可用，但精确的逐页/跟随特性可能降级。</p>
+<p>Windows 10 1809（build 17763）或更新版本，x64。当前版本只对主显示器提供一个全屏批注层，不支持触摸笔压力、保存/导出、多显示器分别批注。目前仅适配 WPS 文字（Word）、WPS PDF 和 WPS 演示（PPT，放映模式）；其他软件或窗口不适配。WPS 接口或跟踪异常时的视觉后备只作 WPS 容错，精度可能降低。</p>
 <h2>隐私与条款</h2>
 <p><a href="privacy.html">查看《浮墨 FloatInk 隐私政策》</a>。Microsoft Store 的购买、账号与退款受 Microsoft 相关条款约束。</p>
 </div></div></main>
