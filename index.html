@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>浮墨 FloatInk — 把重点圈在屏幕上</title>
-<meta name="description" content="浮墨 FloatInk 是一款透明置顶的 Windows 屏幕批注工具，目前仅适配 WPS 文字（Word）、WPS PDF 和 WPS 演示（PPT，放映模式）：随动批注让笔迹跟着内容走，WPS 演示逐页独立画布。3 天试用，¥5 一次性买断（以 Microsoft Store 为准）。">
+<meta name="description" content="浮墨 FloatInk：仅适配 WPS 文字（Word）、WPS PDF 与 WPS 演示（PPT，放映）的透明批注工具。圈注跟着内容走，PPT 每页独立画布，翻回旧页笔记还在，清空只清当前页。买断制，新用户 3 天（72 小时）免费试用；其他软件或窗口不适配。">
 <link rel="icon" type="image/png" href="icon-256.png">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -18,7 +18,7 @@
   <div>
     <div class="eyebrow">FloatInk · 实时屏幕批注</div>
     <h1>把重点，<br>圈在屏幕上。</h1>
-    <p class="lead">浮墨是一款透明置顶的桌面批注层。目前<strong>仅适配 WPS 文字（Word）、WPS PDF 和 WPS 演示（PPT，放映模式）</strong>：用画笔、荧光笔和局部橡皮，把 WPS 课件里的重点边讲边标出来——不替换你的课件，也不修改原文档。其他软件或窗口不适配。</p>
+    <p class="lead">浮墨是一款透明置顶的 Windows 屏幕批注工具。目前<strong>仅适配 WPS 文字（Word）、WPS PDF 和 WPS 演示（PPT，放映模式）</strong>：圈注跟着内容走，PPT 每页独立画布，翻回旧页笔记还在，清空只清当前页。用画笔、荧光笔和局部橡皮把重点边讲边标出来——不替换课件，也不修改原文档。其他软件或窗口不适配。</p>
     <a class="cta" href="#trial">查看试用与买断</a>
     <a class="cta secondary" href="support.html">获得支持</a>
     <p class="muted" style="margin-top:18px;font-size:14px;">Windows 10 1809+ / x64 · 一次性买断 · 无订阅、无广告</p>
@@ -38,9 +38,9 @@
   <div class="grid g3" style="margin-top:24px;">
     <div class="card"><div class="num">1</div><h3>画笔、荧光笔、局部橡皮</h3><p>用红色画笔圈出结论，用半透明荧光笔划过概念；橡皮只擦经过的那一小段。</p></div>
     <div class="card"><div class="num o">2</div><h3>选择、移动、撤销重做</h3><p>框选多条笔迹移动位置，不碰下方课件；撤销重做与清空都只在批注层里操作。</p></div>
-    <div class="card"><div class="num">3</div><h3>随滚动跟手的批注</h3><p>WPS Writer / WPS PDF 优先读取正在阅读的原生滚动位置和显示比例；只有 WPS 接口或跟踪异常时才用本机视觉后备作为容错，不是对其他软件的适配。</p></div>
+    <div class="card"><div class="num">3</div><h3>随动批注：笔迹跟着内容走</h3><p>滚动 WPS Writer / WPS PDF 时，红圈、重点和箭头跟着原内容移动，不用反复重画。WPS 优先读取原生滚动位置和显示比例；只有 WPS 接口或跟踪异常时才用本机视觉后备作为容错，不是对其他软件的适配。</p></div>
     <div class="card"><div class="num o">4</div><h3>WPS 演示逐页独立画布</h3><p>WPS 演示全屏放映时，每页都有自己独立的批注画布：翻页时笔迹跟页切换，翻回旧页笔记仍在；清空只清当前页，不影响其他页。</p></div>
-    <div class="card"><div class="num">5</div><h3>暂停穿透</h3><p>点一下“暂停”或按 Ctrl+Alt+Space，点击与滚轮就回到下方课件；再点“继续”，笔迹仍在。</p></div>
+    <div class="card"><div class="num">5</div><h3>暂停穿透</h3><p>点橙色“暂停批注”或按 Ctrl+Alt+Space，批注层就会穿透，鼠标可点击、滚动下方 WPS 课件；已有笔迹仍在，点绿色“继续批注”恢复。</p></div>
     <div class="card"><div class="num o">6</div><h3>四边都能放的工具栏</h3><p>拖动左侧手柄，横条与细长竖条在四边自动切换；拖到哪边，工具就在手边。</p></div>
   </div>
 </section>
@@ -75,13 +75,21 @@
 <section id="screens">
   <div class="eyebrow" style="color:#b1451f;">界面预览</div>
   <h2>看一眼，就知道重点在哪。</h2>
-  <p class="muted">以下为浮墨真实界面截图；背景是脚本生成的原创虚构讲义，不是真实课堂、学生作业或 WPS 窗口截屏。截图中的“试用剩余”是开发环境预览状态，实际剩余时间由应用内计时显示。</p>
+  <p class="muted">以下 4 张为浮墨真实界面截图，后面 4 张为根据真实界面与原创虚构课件制作的宣传说明图（不是录屏）。背景是脚本生成的原创虚构讲义，不是真实课堂、学生作业或 WPS 窗口截屏。截图中的“试用剩余”是开发环境预览状态，实际剩余时间由应用内计时显示。</p>
   <div class="shots">
     <figure><img src="02-slides.png" alt="荧光笔课件批注界面"><figcaption>荧光笔与画笔：在原创示例课件上标出概念和条件。</figcaption></figure>
     <figure><img src="03-writer.png" alt="浮墨在原创讲义样例上的界面"><figcaption>文档跟随功能示意：真实浮墨窗口叠加在原创讲义样张上；WPS Writer/PDF 的原生滚动位置跟随已在真实 WPS 中单独验证。</figcaption></figure>
     <figure><img src="04-readonly.png" alt="试用到期后的只读模式界面"><figcaption>到期只读：旧笔迹仍可查看，新增、擦除和移动都被禁用。</figcaption></figure>
     <figure><img src="05-dialog.png" alt="浮墨许可与试用窗口"><figcaption>许可窗口：清楚显示试用剩余时间，或已购买完整版；购买走 Microsoft Store。</figcaption></figure>
   </div>
+  <h3 style="margin-top:30px;">宣传说明图：随动批注 · PPT 逐页画布 · 四边停靠 · 暂停穿透</h3>
+  <div class="shots" style="margin-top:14px;">
+    <figure><img src="06-follow-explainer.png" alt="随动批注对比说明：普通屏幕批注的笔迹停在屏幕原位，浮墨的圈注跟着内容走"><figcaption><b>随动批注：</b>滚动 WPS Writer / WPS PDF 时，红圈和重点跟着原内容一起走。左列为普通屏幕批注的错位示意，右列为浮墨；两列使用同一份原创虚构课件，是宣传说明，不是录屏。</figcaption></figure>
+    <figure><img src="07-ppt-pages-explainer.png" alt="WPS 演示逐页独立画布说明：第02页画笔记，翻到第03页清空只清当前页，翻回第02页笔记仍在"><figcaption><b>WPS 演示逐页独立画布：</b>第02页先圈重点，翻到第03页使用自己的画布；清空第03页只清当前页，翻回第02页旧笔记仍在。</figcaption></figure>
+    <figure><img src="08-toolbar-four-edges.png" alt="浮墨工具栏在顶部、右侧、左侧、底部吸附的四种真实界面状态"><figcaption><b>四边吸附：</b>工具栏在顶部、右侧、左侧、底部停靠，横条与细长竖条随位置自动切换；四张均为真实界面截图拼版。</figcaption></figure>
+    <figure><img src="09-pause-passthrough.png" alt="浮墨暂停批注与继续批注的真实工具栏和批注层状态对比"><figcaption><b>暂停穿透：</b>点橙色“暂停批注”变为绿色“继续批注”，鼠标可直接操作下方 WPS 课件，已有笔迹不会移除；再点一次继续批注。</figcaption></figure>
+  </div>
+  <div class="notice" style="margin-top:18px;"><b>使用提示：</b>若使用过程中出现字迹不能跟随屏幕内容准确移动的情况，请重启浮墨软件即可恢复正常。</div>
 </section>
 
 <section id="trial">
