@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 — 浮墨 FloatInk</title>
+<meta name="description" content="浮墨 FloatInk 隐私政策：屏幕与笔迹在本机处理，不上传；Microsoft Store 许可与购买说明。">
+<link rel="icon" type="image/png" href="icon-256.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="icon-256.png" alt="浮墨 FloatInk 图标" width="40" height="40">浮墨 FloatInk</a>
+  <nav aria-label="主导航"><a href="index.html#features">功能</a><a href="index.html#trial">试用与购买</a><a href="privacy.html">隐私政策</a><a href="support.html">支持</a></nav>
+</div></header>
+<div class="wrap page-title"><div class="breadcrumb"><a href="index.html">首页</a> / 隐私政策</div></div><main style="padding-top:10px;"><div class="wrap"><article class="doc"><h1>浮墨 FloatInk 隐私政策</h1>
+<p><strong>生效日期：2026 年 12 月 20 日</strong><strong>适用产品：浮墨 FloatInk（Microsoft Store 版，版本 0.17.x）</strong><strong>发布地址：见 Microsoft Store 产品页「隐私政策」链接（如本页被单独托管，则以本页最终公开 URL 为准）</strong></p>
+<p>浮墨 FloatInk 是一款在本机运行的 Windows 透明屏幕批注工具，用来在教师共享的屏幕内容上画线、圈注和讲解。我们把这个产品做成“默认不收集、默认不上传”的工具：批注笔迹只保存在本次运行的内存中，退出应用后不保留；应用没有账号系统、没有广告、没有分析 SDK、没有开发者自建的服务器。</p>
+<p>如对本政策或应用的处理方式有疑问，请联系：<strong>1725192205@qq.com</strong>。</p>
+<h2>1. 谁负责处理</h2>
+<p>浮墨 FloatInk 由独立开发者（以下称“我们”）通过 Microsoft Store 发布。Microsoft Store 的购买、下载、账号登录、评价与退款由 Microsoft 按其条款处理；我们不会获得你的 Microsoft 账号密码、完整支付卡号或 Microsoft 账号资料。</p>
+<h2>2. 应用会在本机处理哪些信息</h2>
+<p>为了把透明批注浮在课件上并让笔迹跟随内容，应用在你的设备上、在内存中处理下列信息。<strong>这些信息不会由浮墨上传给开发者或第三方。</strong></p>
+<table><thead><tr><th>信息</th><th>用途</th><th>是否保存到磁盘</th></tr></thead><tbody>
+<tr><td>屏幕画面（通过 Windows 桌面复制 DXGI/DXcam，或不可用时用 mss 截取）</td><td>当没有可用的原生位置信息时，进行本机视觉位移计算，帮助笔迹跟随滚动</td><td>否（正常使用时不保存；见下方调试例外）</td></tr>
+<tr><td>笔迹、荧光笔、橡皮与选择框的坐标、颜色和粗细</td><td>在当前屏幕层上显示与撤销/重做</td><td>否；仅本次运行内存，退出或崩溃后不保证保留</td></tr>
+<tr><td>前台窗口的标题、进程/窗口类、窗口位置与屏幕 DPI、屏幕尺寸</td><td>识别可跟随的 WPS 文档窗口、处理多屏/DPI 布局、置顶和显示工具栏</td><td>仅可能作为普通运行日志的一部分写入本机日志；不上传</td></tr>
+<tr><td>滚轮输入、鼠标位置、键盘快捷键</td><td>转发滚轮、绘制、撤销、切换工具和暂停/继续</td><td>否（可能会写状态日志）</td></tr>
+<tr><td>通过 Windows 辅助功能接口（UI Automation）读取的滚动条位置、页面信息；通过本机 COM 自动化接口读取的 WPS 显示比例、放映页码、演示文稿路径</td><td>在用户开启了 WPS 相关自动化接口时，让笔迹更准确地跟手、按放映页切换画布</td><td>仅可能把页码/窗口标识等写入本机日志；不上传。WPS 不可用或未开启接口时改用本机视觉后备</td></tr>
+</tbody></table>
+<p>应用读取屏幕是为了计算位移和显示批注，<strong>不是屏幕录制器</strong>：它不会在正常使用中保存截图或视频，也不会把屏幕内容发送出去。我们不在程序代码中写入上传屏幕、笔迹或个人文档内容的网络请求。</p>
+<h3>调试例外（仅在你或技术支持主动开启时）</h3>
+<ul>
+<li>设置环境变量 <code>FLOATINK_TRACK_DUMP_DIR</code> 到某个文件夹时，应用会把用于诊断位移的有限帧快照（<code>.npz</code>，最多 100 个）写入该文件夹。</li>
+<li>设置环境变量 <code>FLOATINK_TRACK_DEBUG=1</code> 时，日志更详细。</li>
+<li>这两个开关默认关闭，不会由商店版正常启动启用。开启后文件仍只写入你指定的本机位置，不上传；请勿把含学生个人信息或未授权讲义的截图/日志公开发布。</li>
+</ul>
+<h2>3. Microsoft Store 许可与购买</h2>
+<ul>
+<li>应用通过 Windows 自带的 Microsoft Store 许可接口（<code>Windows.Services.Store.StoreContext</code>）核对“是否有可用的商店许可、是否为试用、是否已购买”等状态，以决定是否显示完整功能、试用剩余时间或只读模式。</li>
+<li>当你点击“购买完整版”时，购买界面、价格确认、付款和收据全部由 <strong>Microsoft Store</strong> 处理。应用不会直接接触你的支付方式，也不提供绕过 Microsoft Store 的支付、激活码或第三方付款链接。</li>
+<li>为了在离线或商店接口临时不可用时判断是否仍可使用，应用会在本机保存最近一次<strong>成功核对</strong>的商店许可结果（含 <code>isActive</code>、<code>isTrial</code>、到期时间字符串、SKU/产品标识等非付款信息），并带本地完整性校验。它是许可状态缓存，不包含您的姓名、邮箱或支付信息；其有效期最多 7 天，逾期后以“商店不可用、只读”方式处理。</li>
+<li>商店许可或购买界面由 Microsoft 提供；Microsoft 对账号、支付、商店遥测等信息的处理适用 <a href="https://privacy.microsoft.com/zh-cn/privacystatement">Microsoft 隐私声明</a>。</li>
+</ul>
+<h2>4. 在本机保存的文件与保留时间</h2>
+<p>正常使用（商店版）时，应用在 <code>%LOCALAPPDATA%\FloatInk\</code> 下保存少量本机数据。MSIX 安装的程序文件本身位于 Windows 管理的包目录。</p>
+<table><thead><tr><th>本机位置</th><th>内容</th><th>保留与清理</th></tr></thead><tbody>
+<tr><td><code>%LOCALAPPDATA%\FloatInk\floatink.log</code>（以及 <code>floatink.log.1</code>、<code>floatink.log.2</code>）</td><td>运行日志：启动/版本、窗口类与标题等上下文、屏幕/DPI 指标、WPS 页面和跟随事件、性能/异常堆栈。可能包含你当时打开的文档标题或页面号。</td><td>每个文件最大 2 MiB，当前文件加两个轮转备份，共最多约 6 MiB；继续写满后旧日志自动覆盖。应用不会自动上传。</td></tr>
+<tr><td><code>%LOCALAPPDATA%\FloatInk\licensing\trial_v1.json</code></td><td>3 天（72 小时）应用内试用的开始时间、最近一次记录的观察时间、随机生成的本地安装标识；带本地完整性校验签名。</td><td>用于计算剩余时间、抵抗把系统时钟往回调或手工改时间；在卸载应用后不会自动删除，直到你手动删除。</td></tr>
+<tr><td>注册表 <code>HKEY_CURRENT_USER\Software\FloatInk\Licensing</code>，值 <code>TrialV1</code></td><td>应用尝试保存的与上一行同内容的本地备份副本（若系统允许写入；用于试用记录恢复与篡改检测）。</td><td>同上；只删一处时另一处有效记录会恢复起点，两处都删/都被清除时下次启动可能重新计时，见下方说明。</td></tr>
+<tr><td><code>%LOCALAPPDATA%\FloatInk\licensing\store_v1.json</code></td><td>最近一次成功的 Microsoft Store 许可核对结果缓存（见第 3 节），带完整性校验。</td><td>新的核对会覆盖；超过 7 天不再作离线依据；卸载后本地残留直到你手动删除。</td></tr>
+<tr><td><code>%LOCALAPPDATA%\FloatInk\comtypes_cache\</code></td><td>Windows COM 类型库在本机自动生成的 Python 接口定义缓存（如 UIAutomation/Office 接口代码），用于调用系统辅助功能和 WPS 自动化；不包含屏幕、笔迹或文档正文。</td><td>按需生成并复用；卸载后可能保留，可手动删除，应用下次需要时会重新生成。</td></tr>
+<tr><td>若你主动设置调试环境变量</td><td>诊断 <code>.npz</code> 帧与更详细日志，写到指定目录。</td><td>由你自行管理和删除；我们不接收。</td></tr>
+</tbody></table>
+<blockquote>说明：上述 <code>%LOCALAPPDATA%\FloatInk\</code> 普通用户数据目录和 <code>HKCU</code> 注册表键是为“重装后不丢失试用/诊断历史”而保留的，卸载程序不会自动清除它们。你可以在卸载后手动删除该目录与注册表项。若只清除其中一处，另一处有效记录可恢复试用起始时间；若你手动同时清除两处，应用在本机将无法知道先前已用过的试用，可能重新建立本地试用起始时间。本地试用记录不是防专业逆向的 DRM，已购状态始终以 Microsoft Store 的许可为准；商店的已购许可由你的 Microsoft 账号保存，重新安装后可通过“刷新许可”或再次启动恢复已购状态。</blockquote>
+<h2>5. 我们不会做什么</h2>
+<ul>
+<li>不创建开发者运营的账号系统，不要求邮箱/手机号，不收集通讯录、位置、照片库、麦克风、摄像头或剪贴板。</li>
+<li>不接入广告、统计、崩溃上报、远程配置、自动更新器或任何开发者自建的遥测。</li>
+<li>不出售、出租或与广告商共享你的屏幕、文档或笔迹信息。</li>
+<li>不读取未在界面上说明的文档内容；WPS 的 COM/UIA 读取仅是本机只读查询，用于滚动位置、缩放、放映页号和窗口识别，不修改文档。</li>
+<li>不把应用用于向未成年人收集个人信息；本产品是给教师/办公用户的工具，不面向儿童独立使用。</li>
+</ul>
+<h2>6. 安全与数据位置</h2>
+<p>上述处理全部发生在你的 Windows 设备上。我们使用当前用户目录保存日志和许可状态；本地试用记录与商店许可缓存带本地完整性校验，日志没有加密或完整性签名。它们都不是加密存储，也不是防专业逆向的 DRM。请像保护普通本地文档一样保护你的设备账号和日志目录。</p>
+<p>如我们未来增加云同步、账号、在线诊断或其他收集功能，会在功能启用前更新本政策和商店隐私披露，并依法取得同意或提供选择。</p>
+<h2>7. 你的选择与权利</h2>
+<ul>
+<li>你可以关闭应用后手动删除上述本地日志文件；删除日志不会影响商店许可。修改系统时间不会产生新的试用时间（上次观察时间会阻止把时钟回拨来延长试用）；清除试用记录的影响见上方说明。</li>
+<li>如需查阅、更正或删除我们持有的你的个人信息：我们默认不持有你的个人信息或账号资料；请通过 1725192205@qq.com 联系我们，我们会在适用法律要求的期限内回复。</li>
+<li>Microsoft 账号、购买记录、评价与支付数据由 Microsoft 管理；相关删除/访问请求请通过 <a href="https://account.microsoft.com/privacy">Microsoft 隐私门户</a> 提交。</li>
+<li>如果本政策有重大变更，我们会在新的版本中更新本页顶部的生效日期，并在需要时通过商店更新说明提示。</li>
+</ul>
+<h2>8. 第三方组件与链接</h2>
+<p>应用内含开源组件（PySide6/Qt、OpenCV、NumPy、mss、DXcam、comtypes 等），其许可证与版权声明在安装目录的 <code>licenses/</code> 中一并提供。这些组件在本机运行；它们本身不使浮墨获得你的数据。Microsoft Store 产品页、隐私门户等外部链接由相应站点按其隐私政策处理。</p>
+<p>本政策的公开网页由第三方静态托管服务（例如 GitHub Pages）提供；托管商可能按其自己的隐私声明记录常规的网站访问日志（如 IP 地址、浏览器类型、访问时间）。这类网站访问日志不是浮墨应用收集或上传的数据，也不包含你的屏幕或笔迹。</p>
+<h2>9. 联系方式</h2>
+<ul>
+<li>支持邮箱：<strong>1725192205@qq.com</strong></li>
+<li>商店产品页：在 Microsoft Store 搜索“浮墨 FloatInk”。</li>
+<li>本政策的公开入口：Microsoft Store 商品页所列的隐私政策链接（指向本页）。</li>
+</ul>
+<p>如你认为我们违反了本政策，请先通过上述邮箱联系我们，以便我们查清并处理。</p></article></div></main>
+<footer><div class="wrap">
+  <div>© 2026 浮墨 FloatInk · 为屏幕讲解而生的本机批注工具</div>
+  <div><a href="privacy.html">隐私政策</a> · <a href="support.html">支持</a></div>
+</div></footer>
+</body>
+</html>

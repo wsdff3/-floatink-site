@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>支持 — 浮墨 FloatInk</title>
+<meta name="description" content="浮墨 FloatInk 支持、常见问题、试用购买与隐私说明。">
+<link rel="icon" type="image/png" href="icon-256.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="icon-256.png" alt="浮墨 FloatInk 图标" width="40" height="40">浮墨 FloatInk</a>
+  <nav aria-label="主导航"><a href="index.html#features">功能</a><a href="index.html#trial">试用与购买</a><a href="privacy.html">隐私政策</a><a href="support.html">支持</a></nav>
+</div></header>
+
+<div class="wrap page-title"><div class="breadcrumb"><a href="index.html">首页</a> / 支持</div><h1>浮墨 FloatInk 支持</h1><p class="muted">安装、试用、购买与批注使用问题的集中解答。</p></div>
+<main style="padding-top:12px;"><div class="wrap"><div class="doc">
+<h2 style="border-top:0;margin-top:0;">联系我们</h2>
+<p>支持邮箱：<a href="mailto:1725192205@qq.com"><b>1725192205@qq.com</b></a>。请尽量在邮件中说明 Windows 版本、浮墨版本（在许可窗口或日志开头可查看）、使用的是 WPS 还是其他窗口，以及复现步骤。请不要发送含学生个人信息或未授权讲义的内容。</p>
+<p>我们通常会在数个工作日内回复；这是独立开发者产品，不提供 24 小时电话支持。</p>
+<h2>常见问题</h2>
+<div class="faq">
+<details open><summary>为什么启动后只看到一条工具栏，没有主窗口？</summary><p>浮墨是透明置顶的批注层，设计上不打开传统主窗口。工具栏就是操作入口；透明区域点击下方窗口或先点“暂停”。</p></details>
+<details><summary>试用多久？到期后会怎样？</summary><p>从商店版首次启动起记录起点，72 小时（3 天）内可全功能试用；只有 Microsoft Store 确认有效的试用许可后才解锁，确认前保持只读。到期且未购买时进入只读模式：能继续查看当前屏幕上已有的笔迹，但不能新增、擦除、移动、撤销/重做或清空；批注层会自动让鼠标穿透到下方内容，暂停/继续与绘制工具不可用；仍可拖动工具栏、点品牌打开许可/购买窗口和退出。应用内没有保存/导出功能。</p></details>
+<details><summary>为什么商店里没有“3 天试用”的选项？</summary><p>Microsoft Store 的时长试用档位是 1/7/15/30 天等，没有 3 天档。浮墨在 Partner Center 使用官方支持的 Unlimited 试用设置，并在应用内按商店版首次启动起计时 72 小时（有效许可确认前保持只读）。完整说明见隐私与购买页面，最终以商店显示为准。</p></details>
+<details><summary>购买后换电脑或重装，怎么办？</summary><p>使用同一 Microsoft 账号登录 Microsoft Store 并安装浮墨，应用会向 Microsoft Store 查询该账号的许可并自动解锁（需要联网；也可在许可窗口点“刷新许可”）。不提供单独激活码。付款、退款和账号相关请求由 Microsoft Store 支持处理。</p></details>
+<details><summary>点击“购买完整版”没有反应或提示商店不可用？</summary><p>请确认是通过 Microsoft Store 安装的版本、已登录 Microsoft Store、网络可用；稍后点许可窗口的“刷新许可”。离线或许可接口暂时不可用时，为安全起见应用可能只读，不会把未确认当作已购买。</p></details>
+<details><summary>笔迹没有跟着 WPS 文档走/没有逐页画布？</summary><p>请确认 WPS 版本开放了相关自动化接口；若接口不可用，浮墨会回退到本机视觉方式，不会上传屏幕。可先尝试暂停/继续或重新启动浮墨。不是所有应用/版本都提供相同的原生跟随能力。</p></details>
+<details><summary>如何停止、卸载和清理本地数据？</summary><p>点工具栏“退出”可结束本次批注（可按 Ctrl+Shift+Esc 在任务管理器中查看是否仍在运行）。从 Windows 设置 → 应用 → 已安装的应用中卸载浮墨。卸载不会自动删除 <code>%LOCALAPPDATA%\FloatInk\</code>（日志、试用/许可缓存）和 <code>HKCU\Software\FloatInk\Licensing</code>；可手动删除。清除全部试用记录可能重置本地试用历史，详见隐私政策。</p></details>
+<details><summary>屏幕内容会被上传吗？</summary><p>不会由浮墨上传。屏幕帧只在本机内存中用于计算位移；只有当你主动设置调试环境变量时才会把有限诊断帧写到本机指定目录。详见 <a href="privacy.html">隐私政策</a>。</p></details>
+</div>
+<h2>系统与已知限制</h2>
+<p>Windows 10 1809（build 17763）或更新版本，x64。当前版本只对主显示器提供一个全屏批注层，不支持触摸笔压力、保存/导出、多显示器分别批注；未安装 WPS 时基本批注可用，但精确的逐页/跟随特性可能降级。</p>
+<h2>隐私与条款</h2>
+<p><a href="privacy.html">查看《浮墨 FloatInk 隐私政策》</a>。Microsoft Store 的购买、账号与退款受 Microsoft 相关条款约束。</p>
+</div></div></main>
+
+<footer><div class="wrap">
+  <div>© 2026 浮墨 FloatInk · 为屏幕讲解而生的本机批注工具</div>
+  <div><a href="privacy.html">隐私政策</a> · <a href="support.html">支持</a></div>
+</div></footer>
+</body>
+</html>
